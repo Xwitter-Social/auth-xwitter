@@ -4,7 +4,6 @@
 
 # 🐦 Xwitter - Auth Service
 
-> 🌐 **Auth em produção:** https://auth-xwitter.onrender.com/docs — documentação Swagger com o fluxo de login e refresh.
 >
 > 🧩 **Infraestrutura completa:**
 >
